@@ -4,7 +4,8 @@ import React from 'react';
 import ReactDOM from 'react-dom';
 import App from "./App.js";
 ```
-These are importing the react stuff
+See the Imports page.
+
 ***
 ```
 ReactDOM.render(
